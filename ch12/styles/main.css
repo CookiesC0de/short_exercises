@@ -33,3 +33,45 @@ input, select, button {
 label {
     display: block;
 }
+
+fieldset {
+    border: 1px solid gray;
+    padding: 0 1em .5em;
+    margin-bottom: 1em;
+}
+legend {
+    font-weight: bold;
+    font-size: 120%;
+}
+textarea {
+    font-family: inherit;
+    font-size: inherit;
+    padding: .25em;
+    border-radius: 5px;
+}
+
+input:required:invalid {
+    border: 2px solid red;
+}
+input:required:valid {
+    border: 2px solid green;
+}
+
+.btn {
+    width: 8em;
+    font-weight: bold;
+    color: var(--light);
+    border: 2px solid var(--dark);
+}
+.btn_submit {
+    background-color: darkgreen;
+}
+.btn_reset {
+    background-color: red;
+}
+.btn_submit:hover, .btn_submit:focus {
+    background-color: green;
+}
+.btn_reset:hover, .btn_reset:focus {
+    background-color: darkred;
+}
